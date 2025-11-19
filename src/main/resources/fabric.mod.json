@@ -16,10 +16,7 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			{
-				"value": "cobalt.Cobalt",
-				"adapter": "kotlin"
-			}
+			"cobalt.CobaltMod"
 		],
 		"client": [
 			{
@@ -41,12 +38,14 @@
 			"environment": "client"
 		}
 	],
+	"custom": {
+		"cobalt_update_api": "https://api.github.com/repos/muffinboi-cmd/cobalt/releases/latest"
+	},
 	"depends": {
 		"fabricloader": ">=0.17.3",
 		"minecraft": "~1.20.1",
 		"java": ">=17",
-		"fabric-api": "*",
-		"fabric-language-kotlin": "*"
+		"fabric-api": "*"
 	},
 	"suggests": {
 		"another-mod": "*"
