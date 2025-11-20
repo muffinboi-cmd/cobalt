@@ -19,16 +19,7 @@
 			"cobalt.CobaltMod"
 		],
 		"client": [
-			{
-				"value": "cobalt.CobaltClient",
-				"adapter": "kotlin"
-			}
-		],
-		"fabric-datagen": [
-			{
-				"value": "cobalt.CobaltDataGenerator",
-				"adapter": "kotlin"
-			}
+			"cobalt.CobaltClient"
 		]
 	},
 	"mixins": [
@@ -42,9 +33,9 @@
 		"cobalt_update_api": "https://api.github.com/repos/muffinboi-cmd/cobalt/releases/latest"
 	},
 	"depends": {
-		"fabricloader": ">=0.17.3",
-		"minecraft": "~1.20.1",
-		"java": ">=17",
+		"fabricloader": ">=0.15.11",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
 		"fabric-api": "*"
 	},
 	"suggests": {
